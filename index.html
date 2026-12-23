@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mini-Monster Inseln – such deine Insel</title>
+<meta name="description" content="Jeder baut seine Insel im TikTok-LIVE von @spielminimonster.">
+<link rel="stylesheet" href="stil.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script>
+</head>
+<body>
+<header class="schild"><img src="profil.jpg" alt="Unser Mini-Monster" width="92" height="92"><div><h1>Mini-Monster<br>Inseln</h1><p>Schreib <span class="cmd">BAU</span> und die Insel gehört dir!</p></div></header>
+<div id="wimpel" class="wimpel"></div>
+<form id="suche" class="suche" autocomplete="off">
+  <input id="name" type="search" placeholder="Dein TikTok-Name …" aria-label="Dein TikTok-Name">
+  <button>Los!</button>
+</form>
+<div id="treffer" class="treffer"></div>
+<main id="inhalt"></main>
+<footer>
+  <p class="ruf">Mini-Monster · <b>LIVE</b> auf TikTok <a href="https://www.tiktok.com/@spielminimonster" target="_blank" rel="noopener">@spielminimonster</a></p>
+  <p id="stand"></p>
+</footer>
+<nav id="leiste">
+  <a href="#start"><i>🏠</i>Start</a>
+  <a href="#insel"><i>🏝️</i>Insel</a><a href="#monster"><i>🐲</i>Monster</a>
+  <a href="#rang"><i>🏅</i>Ränge</a>
+  <a href="#arena"><i>⚔️</i>Arena</a>
+  <a href="#zahlen"><i>📊</i>Zahlen</a>
+</nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>
